@@ -53,8 +53,11 @@ $ npm run test
 # e2e tests
 $ npm run test:e2e
 
-# test coverage
+# test coverage Documentation
 $ npm run test:cov
+
+# test Watches mode observer
+$ npm run test:watch
 ```
 
 ## Deployment
